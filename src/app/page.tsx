@@ -67,9 +67,9 @@ export default function Home() {
           <div style={{ flex: 1, minWidth: 280 }}>
             <div style={{ position: "relative" }}>
               <div style={{ background: "#080810", border: "1px solid #FFB81C40", borderRadius: 8, padding: "10px 52px 10px 14px", fontFamily: "monospace", fontSize: 12, color: "#FFB81C", wordBreak: "break-all", lineHeight: 1.5 }}>
-                GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52
+                gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG
               </div>
-              <CopyButton text="GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52" />
+              <CopyButton text="gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG" />
             </div>
           </div>
           <div style={{ display: "flex", gap: 16, flexShrink: 0 }}>

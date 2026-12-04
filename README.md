@@ -224,7 +224,7 @@ All models defined in `prisma/schema.prisma`:
 
 ```
 $ANSEM Mint:  9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
-Ansem Wallet: GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52
+Ansem Wallet: gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG
 $CLAW Mint:   739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump
 ```
 

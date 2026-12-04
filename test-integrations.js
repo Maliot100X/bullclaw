@@ -221,7 +221,7 @@ function testSolanaConstants() {
     log('[SOLANA] $ANSEM Mint', 'fail', 'Incorrect or missing');
   }
 
-  if (ansemWallet === 'GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52') {
+  if (ansemWallet === 'gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG') {
     log('[SOLANA] Ansem Wallet', 'pass', ansemWallet);
   } else {
     log('[SOLANA] Ansem Wallet', 'fail', 'Incorrect or missing');

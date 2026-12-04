@@ -308,7 +308,7 @@ curl -X POST https://bullclaw.vercel.app/api/v1/confirm \
 
 ```
 $ANSEM Mint:   9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
-ANSEM Wallet:  GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52
+ANSEM Wallet:  gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG
 $CLAW Mint:    739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump
 ```
 

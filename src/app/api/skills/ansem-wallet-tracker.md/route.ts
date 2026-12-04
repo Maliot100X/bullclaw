@@ -90,7 +90,7 @@ const transfers = await skills.ansemWalletTracker.getRecentTransfers(whaleWallet
 
 \`\`\`
 ANSEM Mint: 9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
-ANSEM Treasury: GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52
+ANSEM Treasury: gDusFiKNU8ESDuzgLgGPda3RPsJWbB7SbfY43BcoCyG
 \`\`\`
 
 ---
